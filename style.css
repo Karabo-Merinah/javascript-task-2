@@ -1,0 +1,49 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+
+}
+
+h1{
+    color:black;
+    font-size: 20px;
+}
+h2{
+    color:black;
+    font-size: 18px;
+}
+h3{
+    color:black;
+    font-size: 16px;
+}
+
+table{
+    width :100%
+}
+
+button{
+    padding: 10px ;
+    font-weight: bold;
+}
+
+#results_area{
+padding: 15px;
+font-family: 'Times New Roman', Times, serif;
+border: 1px solid;
+font-style: normal;
+font-weight: bold;
+}
+
+#results_area.pass{
+    color:green;
+}
+#results_area.fail{
+    color: red;
+}
+#studentList{
+    list-style: circle;
+
+}
+
+
+

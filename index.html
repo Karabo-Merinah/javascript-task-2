@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Grading Scale</title>
+       <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Student Grading scale</h1>
+        <hr>
+     <p>
+        Please enter your name and your mark below to get your results:
+     </p>
+     <form id="student_form">
+        <table>
+            <tr>
+    <td><label name="name" ><b>Enter your name:</b></label></td>
+     <td><input type="text" id="name" name="name"/></td>
+     </tr>
+     <tr>
+      <td><label name="mark"><b>Enter you test mark:</b></label></td>
+     <td><input type="number" id="mark" name="mark" min="0" max="100" /></td> 
+      </tr>
+      <tr>
+        <td></td>
+        <td>
+         <button type="button" id="submit">Submit to view grade results</button>
+        </td>
+      </tr>
+     
+      </table>
+</form>
+<h2>Results Area</h2>
+<div id="results_area"></div>
+<hr>
+<h3>List of all students:</h3>
+<ul id="studentList"></ul>
+
+<script src="script.js"></script>
+
+    </body>
+</html>
